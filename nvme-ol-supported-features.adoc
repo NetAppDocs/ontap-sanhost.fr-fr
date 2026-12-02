@@ -28,11 +28,6 @@ Les fonctionnalités prises en charge pour la configuration hôte avec NVMe over
 | 9.16.1 ou version ultérieure 
 
 
-| À partir d'Oracle Linux 9.6, nvme prend en charge la politique d'E/S « queue-depth » et est activé comme option par défaut.  a| 
-9.6 ou version ultérieure
-| 9.10.1 ou version ultérieure 
-
-
 | L'authentification sécurisée en bande est prise en charge via NVMe/TCP entre un hôte Oracle Linux et un contrôleur ONTAP.  a| 
 9.4 ou version ultérieure
 | 9.12.1 ou version ultérieure 
