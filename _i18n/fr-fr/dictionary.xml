@@ -2358,8 +2358,6 @@ La liaison du pilote FC est modifiée de<block ref="b9ca0a083600812be33f42f91f00
   <block id="63c3f0dce3adfd21858e4906af8b540e" category="cell">Le nœud ONTAP est non opérationnel lorsque le protocole NVMe/FC est utilisé avec la version 9.9.1 d'ONTAP.</block>
   <block id="75fe6ffd14185a732fe5c93e3655894f" category="cell">ONTAP 9.9.1 a introduit la prise en charge de la commande « abort » NVMe. Lorsque ONTAP reçoit la commande « abort » pour interrompre une commande NVMe fusionnée en attente de sa commande partenaire, une interruption du nœud ONTAP se produit. Le problème est constaté uniquement avec les hôtes qui utilisent des commandes NVMe fusionnées (par exemple, ESX) et le transport Fibre Channel (FC).</block>
   <block id="8f0a705220613d95434cdb5a4fcab23b" category="paragraph">Les machines virtuelles Linux exécutant vSphere 8.x ou version ultérieure et utilisant des adaptateurs NVMe virtuels (vNVMe) rencontrent une erreur d'E/S car la gestion des nouvelles tentatives vNVMe est désactivée par défaut. Afin d'éviter une interruption sur les machines virtuelles Linux utilisant des noyaux plus anciens lors d'une panne de tous les chemins d'accès (APD) ou d'une forte charge d'E/S, VMware a introduit un paramètre réglable « VSCSIDisableNvmeRetry » pour désactiver la gestion des nouvelles tentatives vNVMe.</block>
-  <block id="439f9f6575b13433a06a0706d7693a1a" category="list-text">À partir de RHEL 10.1, la iopolicy par défaut est queue-depth.</block>
-  <block id="729803330c2c3ddc5602fa6a32ed6680" category="paragraph">L'exemple suivant montre les résultats pour un espace de noms hébergé sur un contrôleur ONTAP à deux nœuds pour les systèmes AFF, FAS et ASA ainsi que le système ASA r2 avec NVMe/FC.</block>
   <block id="457f54f6cefd10b25a3bedd3ee0e4fa3" category="example-title">Afficher un exemple de sortie AFF, FAS et ASA</block>
   <block id="4cbc3c8523dd8f70db284b7defb44454" category="paragraph">L'exemple suivant montre des sorties affichant un espace de noms hébergé sur un contrôleur ONTAP à deux nœuds pour les systèmes AFF, FAS et ASA ainsi que les systèmes ASA r2 avec NVMe/TCP.</block>
   <block id="88694bea2b4bb7ab31183cf89c0abc9a" category="open-title">Hôte Oracle Linux</block>
@@ -2420,7 +2418,6 @@ La liaison du pilote FC est modifiée de<block ref="b9ca0a083600812be33f42f91f00
   <block id="7fdeebee493b9a3e417668ecac67c728" category="paragraph">Les fonctionnalités prises en charge pour la configuration hôte avec NVMe over Fabrics (NVMe-oF) varient en fonction de votre version d'ONTAP et d'Oracle Linux.</block>
   <block id="b4979b8a9257fbc55c7cf680ad6bbf80" category="cell">NVMe/FC et NVMe/TCP signalent tous les chemins optimisés sur les systèmes ASA r2</block>
   <block id="11b1dc19c767a0b45a9e30a60b2b5afc" category="paragraph">Les fonctionnalités prises en charge pour la configuration de l'hôte avec NVMe over Fabrics (NVMe-oF) varient en fonction de votre version d'ONTAP et de Proxmox.</block>
-  <block id="25aca67f3cb7f286630b231a00c56019" category="paragraph">Sous RHEL 10.0, la stratégie d'iopolicy par défaut est round-robin, mais queue-depth est disponible en tant qu'option configurable. Si vous utilisez RHEL 10.0, vous pouvez changer la stratégie d'iopolicy en queue-depth en modifiant le fichier de règles udev.</block>
   <block id="60b443dae63268022d6d8cb29a7515ea" category="paragraph">Les fonctionnalités prises en charge pour la configuration hôte avec NVMe over Fabrics (NVMe-oF) varient en fonction de votre version d'ONTAP et de RHEL.</block>
   <block id="c5b4acb51d8f8e0f3d63059f404108e9" category="paragraph">Les fonctionnalités prises en charge pour la configuration hôte avec NVMe over Fabrics (NVMe-oF) varient en fonction de votre version de ONTAP et de Rocky Linux.</block>
   <block id="f5d5b6b76188147e08fc97838c63aedb" category="paragraph">Les fonctionnalités prises en charge pour la configuration hôte avec NVMe over Fabrics (NVMe-oF) varient en fonction de votre version d'ONTAP et de SUSE Linux Enterprise Server.</block>
@@ -2485,7 +2482,6 @@ La liaison du pilote FC est modifiée de<block ref="b9ca0a083600812be33f42f91f00
   <block id="e6b48bcfb6f38c19b1d9f9b46825750b" category="doc">Configurer Windows Server 2019 avec NVMe/FC pour le stockage ONTAP</block>
   <block id="054bbd1c65edaf2cf2b1789f41c702f0" category="doc">Découvrez les configurations d’hôte SAN pour le stockage ONTAP</block>
   <block id="2b965faf8670edf168c87cc3e4cd7f22" category="doc">Dépannage de NVMe-oF avec le stockage ONTAP sur les hôtes Linux</block>
-  <block id="108d95e5dc2ef949553c9a0fafc69b42" category="sidebar">En savoir plus sur le SAN Tollkit</block>
   <block id="99d9fff5cb102bc1af76475056d30628" category="sidebar">Découvrez la configuration de FCP et d’iSCSI</block>
   <block id="2577436e0a1529b400f7af13bf054dd3" category="sidebar">Découvrez la configuration NVMe-oF</block>
   <block id="e00f09f4cda9392c891c49988b80edc8" category="sidebar">SLES-FCP</block>
@@ -2562,4 +2558,10 @@ La liaison du pilote FC est modifiée de<block ref="b9ca0a083600812be33f42f91f00
   <block id="95647bc5c51bb9d54e8e2a3ed973cae0" category="summary">Vous pouvez configurer NVMe over Fibre Channel (NVMe/FC) sur des hôtes exécutant Windows Server 2022 pour fonctionner avec les namespace ONTAP.</block>
   <block id="e2394397c76bfb1826c11c873154b1a9" category="summary">Configuration de l’hôte NVMe/FC pour Windows Server 2025 avec des namespaces ONTAP.</block>
   <block id="1df3e24f3b842b072224fecdb054876d" category="paragraph">Vous pouvez configurer NVMe sur Fibre Channel (NVMe/FC) sur des hôtes exécutant Windows Server 2025 pour fonctionner avec les namespace ONTAP.</block>
+  <block id="1d630254d2c5367f0b0576a10d6ac199" category="paragraph">La politique d'E/S par défaut dépend de la version RHEL 10.x :</block>
+  <block id="308de3ecc72ccc9e836a5545898b655d" category="list-text">À partir de RHEL 10.1, la valeur iopolicy par défaut est<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>.</block>
+  <block id="b67eadb59a4160d817c30976cc35992c" category="list-text">Dans RHEL 10.0, la politique d'E/S par défaut est<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block>, mais<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block> est disponible en tant qu'option configurable.</block>
+  <block id="58e3e8e4b74968595e295f10fb7ee4c0" category="listing-title">RHEL 10.1 et versions ultérieures</block>
+  <block id="f50ad339a2fcf7aedfe431f3ae3ef107" category="listing-title">RHEL 10,0</block>
+  <block id="8b6ddde590b02c9283e66c1085fa1c89" category="admonition">La stratégie d'E/S par défaut pour RHEL 10.1 et les versions ultérieures est<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>. La stratégie d'E/S par défaut pour RHEL 10.0 est<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block>.</block>
 </blocks>
