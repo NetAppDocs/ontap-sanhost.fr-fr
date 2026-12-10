@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: nvme-windows-2019.html 
 keywords: nvme, windows, enterprise 
-summary: 'Vous pouvez configurer NVMe over Fibre Channel (NVMe/FC) sur des hôtes exécutant Windows Server 2019 pour un fonctionnement avec des LUN ONTAP.' 
+summary: 'Vous pouvez configurer NVMe sur Fibre Channel (NVMe/FC) sur des hôtes exécutant Windows Server 2019 pour fonctionner avec les namespace ONTAP.' 
 ---
 = Configurer Windows Server 2019 avec NVMe/FC pour le stockage ONTAP
 :hardbreaks:
@@ -16,7 +16,7 @@ summary: 'Vous pouvez configurer NVMe over Fibre Channel (NVMe/FC) sur des hôte
 
 
 [role="lead"]
-Vous pouvez configurer NVMe over Fibre Channel (NVMe/FC) sur des hôtes exécutant Windows Server 2019 pour qu'ils fonctionnent avec des LUN ONTAP.
+Vous pouvez configurer NVMe sur Fibre Channel (NVMe/FC) sur des hôtes exécutant Windows Server 2019 pour fonctionner avec les namespace ONTAP.
 
 .Description de la tâche
 Vous pouvez utiliser la prise en charge suivante avec la configuration hôte NVMe/FC pour Windows 2019. Vous devez également vérifier les limites connues avant de commencer le processus de configuration.
@@ -97,7 +97,7 @@ MPIO connaît les périphériques NVMe, visibles au niveau de la gestion des dis
 ** PDODOedRemiod: *130*
 
 
-. Sélectionnez la stratégie MPIO *Round Robin with Subset*.
+. Sélectionnez la stratégie MPIO *Profondeur de file d'attente minimale*.
 . Modifiez les valeurs du registre :
 +
 [listing]

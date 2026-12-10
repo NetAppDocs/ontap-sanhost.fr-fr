@@ -140,7 +140,7 @@ Les exemples de résultats suivants montrent les paramètres corrects pour les L
 
 +
 
-NOTE: La politique MPIO recommandée est Round Robin avec Subset.
+NOTE: La politique MPIO recommandée est Least Queue Depth.
 
 +
 [role="tabbed-block"]
@@ -156,7 +156,7 @@ Une configuration ASA doit comporter un groupe de chemins actifs/optimisés avec
 ----
 C:\TOOLS>mpclaim -s -d 13
 
-MPIO Disk13: 04 Paths, Round Robin with Subset, Symmetric Access
+MPIO Disk13: 04 Paths, Least Queue Depth, Symmetric Access
     Controlling DSM: Microsoft DSM
     SN: 600A09803831397A545D586E362D2F54
     Supported Load Balance Policies: FOO RR RRWS LQD WP LB
@@ -194,7 +194,7 @@ Une configuration AFF ou FAS doit comporter deux groupes de chemins avec des pri
 ----
 C:\Windows\system32>mpclaim -s -d 0
 
-MPIO Disk0: 04 Paths, Round Robin with Subset, Implicit Only
+MPIO Disk0: 04 Paths, Least Queue Depth, Implicit Only
     Controlling DSM: Microsoft DSM
     SN: 600A0980383136724D5D546931437933
     Supported Load Balance Policies: FOO RRWS LQD WP LB

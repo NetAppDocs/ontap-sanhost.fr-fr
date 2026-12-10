@@ -23,9 +23,9 @@ Les fonctionnalités prises en charge pour la configuration hôte avec NVMe over
 | Fonctionnalité | version hôte RHEL | Version ONTAP 
 
 
-| NVMe/FC et NVMe/TCP signalent tous les chemins optimisés sur les systèmes ASA r2  a| 
+| NVMe/FC et NVMe/TCP signalent tous les chemins optimisés avec l’indicateur san-multipathing active-active de la SVM  a| 
 9.0 ou version ultérieure
-| 9.16.1 ou version ultérieure 
+| 9.19.1 ou version ultérieure 
 
 
 | L'authentification sécurisée en bande est prise en charge via NVMe/TCP entre un hôte RHEL et un contrôleur ONTAP.  a| 
@@ -100,4 +100,4 @@ NOTE: Pour plus de détails sur les configurations prises en charge, consultez l
 | Série 8 | link:nvme-rhel-8x.html["Configuration de NVMe pour RHEL 8.x"] 
 |===
 .Informations associées
-link:https://docs.netapp.com/us-en/ontap/san-admin/start-nvme-fc-service-svm-task.html["Découvrez comment gérer les protocoles NVMe"^]
+link:https://docs.netapp.com/us-en/ontap/san-admin/start-nvme-fc-service-svm-task.html["Découvrez comment gérer les protocoles NVMe"^] link:https://docs.netapp.com/us-en/ontap/san-admin/multipath-automatic-lif-failover-support.html#san-supported-multipath-configurations["Prise en charge ONTAP du multipathing SAN et du basculement automatique des LIF"^]
